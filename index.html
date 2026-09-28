@@ -1,163 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Muhammad Hassan</title>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Muhammad Hassan is a Ph.D. candidate in Information Science at the University of Illinois Urbana-Champaign. His research focuses on usable security, privacy, and digital health.">
+  <title>Muhammad Hassan | Information Science Researcher</title>
+  <style>
+    :root { --ink:#202b36; --muted:#546474; --link:#174f78; --rule:#dde3e8; --paper:#fff; --tint:#f7f9fa; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:15px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    a { color:var(--link); text-underline-offset:3px; }
+    a:hover { color:#0d354f; }
+    a:focus-visible { outline:2px solid var(--link); outline-offset:3px; }
+    .shell { max-width:1000px; margin:0 auto; padding:0 28px; }
+    .site-header { border-top:5px solid #132f47; border-bottom:1px solid var(--rule); background:var(--tint); }
+    .identity { display:flex; align-items:center; gap:25px; padding:32px 0 28px; }
+    .portrait { width:112px; height:112px; flex:0 0 112px; border-radius:3px; object-fit:cover; object-position:center 25%; background:#e9edf0; border:1px solid var(--rule); }
+    h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; }
+    h1 { font-size:2.4rem; line-height:1.14; letter-spacing:-.025em; margin:0 0 6px; }
+    .affiliation { margin:0 0 10px; font-size:1rem; color:#415263; }
+    .header-links { display:flex; flex-wrap:wrap; gap:5px 18px; font-size:.89rem; }
+    .header-links a { text-decoration:none; border-bottom:1px solid #9eb6c6; }
+    .header-links a:hover { border-bottom-color:var(--link); }
+    nav { border-bottom:1px solid var(--rule); }
+    nav .shell { display:flex; align-items:center; gap:22px; overflow-x:auto; white-space:nowrap; padding-top:10px; padding-bottom:10px; }
+    nav a { color:#405266; font-size:.85rem; text-decoration:none; }
+    nav a:hover { color:var(--link); }
+    main { padding-top:10px; padding-bottom:38px; }
+    section { padding:20px 0 21px; border-bottom:1px solid var(--rule); scroll-margin-top:15px; }
+    section:last-child { border:0; }
+    h2 { font-size:1.54rem; line-height:1.2; letter-spacing:-.01em; margin:0 0 9px; }
+    h3 { margin:17px 0 5px; color:#3b5062; font-size:.9rem; font-weight:650; letter-spacing:.02em; }
+    p { margin:5px 0; }
+    .lead { max-width:850px; font-size:1rem; line-height:1.64; }
+    .muted, .source { color:var(--muted); }
+    ul { margin:5px 0; padding-left:19px; }
+    li { margin:4px 0; }
+    .pubs { list-style:none; margin:0; padding:0; }
+    .pubs li { padding:6px 0; border-bottom:1px solid #eef1f3; }
+    .pubs li:last-child { border-bottom:0; }
+    .year { display:inline-block; width:43px; font-size:.87rem; font-variant-numeric:tabular-nums; color:var(--muted); }
+    .cols { display:grid; grid-template-columns:1fr 1fr; column-gap:32px; }
+    .entry { margin:8px 0; }
+    .entry strong { font-weight:650; }
+    footer { padding:18px 0 25px; border-top:1px solid var(--rule); color:var(--muted); font-size:.83rem; }
+    @media(max-width:650px) { .shell{padding:0 19px}.identity{gap:15px;padding:23px 0}.portrait{width:82px;height:82px;flex-basis:82px}h1{font-size:1.87rem}.cols{grid-template-columns:1fr}nav .shell{gap:16px} }
+    @media(max-width:390px) { .identity{align-items:flex-start}.portrait{width:65px;height:65px;flex-basis:65px}h1{font-size:1.62rem} }
+  </style>
 </head>
 <body>
-  <!-- Header with Name and Navigation -->
-  <header class="site-header">
-    <div class="site-title">Muhammad Hassan</div>
-    <nav class="site-nav">
-      <ul>
-        <li><a href="#research-profile">Research</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#teaching">Teaching</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#references">References</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <!-- Main Profile Section -->
-  <section class="profile-section">
-    <div class="profile-left">
-      <img src="assets/profile.png" alt="Profile Picture Placeholder" class="profile-pic">
-      <div class="profile-details">
-
-        <div class="profile-position"><strong>PhD Student, Information Science</strong></div>
-        <div class="profile-affiliation">University of Illinois Urbana-Champaign</div>
-
-        <div class="profile-social">
-          <a href="mailto:mhassa42@illinois.edu" class="icon-btn" title="Email">
-            <img src="assets/email.svg" alt="Email">
-          </a>
-          <a href="https://www.linkedin.com/in/mhassan11/" class="icon-btn" title="LinkedIn" target="_blank">
-            <img src="assets/linkedin.svg" alt="LinkedIn">
-          </a>
-          <a href="https://github.com/mHassan11/" class="icon-btn" title="GitHub" target="_blank">
-            <img src="assets/github.svg" alt="GitHub">
-          </a>
-        </div>
-        <div class="profile-phone">+1 773-744-7604</div>
-        
-        <a class="resume-btn" href="files/Hassan_CV.pdf" target="_blank">Download Resume (PDF)</a>
+  <header class="site-header"><div class="shell identity">
+    <img class="portrait" src="profile.jpg" alt="Portrait of Muhammad Hassan" width="112" height="112" onerror="this.hidden=true">
+    <div>
+      <h1>Muhammad Hassan</h1>
+      <p class="affiliation">Ph.D. Candidate in Information Science<br>University of Illinois Urbana-Champaign</p>
+      <div class="header-links">
+        <a href="mailto:mhassa42@illinois.edu">Email</a>
+        <a href="https://scholar.google.com/citations?user=zzVy8DEAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://ischool.illinois.edu/people/muhammad-hassan">Illinois iSchool</a>
+        <a href="https://www.linkedin.com/in/mhassan11">LinkedIn</a>
       </div>
     </div>
-    <div class="profile-right">
-      <h2 id="research-profile">Research Profile</h2>
-      <p>
-        I am dedicated to improving security and privacy in the Internet of Medical Things (IoMT) while also enhancing interoperability with other IoT and mobile apps systems. My research examines vulnerabilities related to data exposure and privacy concerns within digital technologies. Additionally, I analyze various online platforms to understand user behavior patterns. This comprehensive approach informs the development of more secure and user-friendly technologies.
-      </p>
-      <p class="keywords">
-        <strong>Keywords:</strong> Security, Privacy & Trust; Health Tech; Internet of Medical Things (IoMT); Mobile Apps.
-      </p>
-    </div>
-  </section>
-
-  <main>
-    <section>
-      <h2 id="education">Education</h2>
-      <ul>
-        <li><strong>University of Illinois - Urbana Champaign (UIUC)</strong><br>PhD in Information Science (Aug 2022–Present), CGPA 4.00</li>
-        <li><strong>University of Illinois at Chicago (UIC)</strong><br>Master in Computer Science (Transfer to PhD UIUC) (Aug 2020–May 2022), CGPA 4.00</li>
-        <li><strong>Lahore University of Management Sciences (LUMS)</strong><br>Bachelor in Computer Science (Aug 2016–May 2020)</li>
+  </div></header>
+  <nav aria-label="Primary navigation"><div class="shell">
+    <a href="#about">About</a><a href="#publications">Publications</a><a href="#recognition">Recognition</a><a href="#talks">Talks</a><a href="#conferences">Conferences</a><a href="#teaching">Teaching</a><a href="#research">Research</a><a href="#service">Service</a>
+  </div></nav>
+  <main class="shell">
+    <section id="about"><h2>Research</h2>
+      <p class="lead">I study the usability, accessibility, privacy, and trustworthiness of digital health technologies. My research examines how patients, caregivers, and clinicians understand and use medical devices, mobile health applications, and Internet of Medical Things (IoMT) systems, with particular attention to older adults, people with chronic conditions, and people with disabilities. I also conduct empirical studies of privacy and security in connected and online systems.</p>
+    </section>
+    <section id="publications"><h2>Publications</h2>
+      <h3>Refereed Journal Articles</h3><ul class="pubs">
+        <li><span class="year">2025</span> R. Yener, M. Hassan, and M. Bashir. “Threats and Security Strategies for IoMT Infusion Pumps.” <span class="source"><em>Human Factors in Cybersecurity</em>, vol. 168.</span></li>
+      </ul>
+      <h3>Conference Proceedings</h3><ul class="pubs">
+        <li><span class="year">2026</span> M. Hassan, R. Yener, E. Gumusel, and M. Bashir. “AI Healthcare Chatbots as Information Infrastructure: Large-Scale Study of User-Reported Breakdowns.” <span class="source">ASIS&amp;T.</span></li>
+        <li><span class="year">2026</span> T. Wang, M. Hassan, and M. Bashir. “AI-Driven Digital Twin System Auditor for Secure and Trustworthy EHR Operations.” <span class="source">TRUST-AI, co-located with IEEE ICHI.</span></li>
+        <li><span class="year">2026</span> M. Hassan and M. Bashir. “User Privacy Expectations in Connected Heart Devices.” <span class="source">Annual PrivaCI Symposium.</span></li>
+        <li><span class="year">2026</span> M. Hassan, C. Gunter, S. Landau, and M. Bashir. “Insights from GitHub Community on the Matter Standard: Developer Perspectives and Challenges.” <span class="source">SDIoTSec, co-located with NDSS.</span></li>
+        <li><span class="year">2025</span> M. Hassan, M. Bashir, and Y. Ma. “Designing for Transparency: A Multilingual Analysis of Privacy Policy Usability and Compliance in Chinese, Japanese, and Korean Contexts.” <span class="source">HCII, CCIS 2525.</span></li>
+        <li><span class="year">2025</span> M. Hassan, M. Bashir, and I. Brooks. “Listening to Users: Privacy and Security in Mobile Health Apps.” <span class="source">HCII, LNCS 15824.</span></li>
+        <li><span class="year">2023</span> M. Hassan and M. Bashir. “Unveiling Privacy Measures in Mental Health Applications.” <span class="source">ACM UbiComp/ISWC.</span></li>
+        <li><span class="year">2023</span> H.-Y. Huang, S. Demetriou, M. Hassan, G. S. Tuncay, C. A. Gunter, and M. Bashir. “Evaluating User Behavior in Smartphone Security: A Psychometric Perspective.” <span class="source">USENIX SOUPS.</span></li>
+        <li><span class="year">2023</span> M. Hassan, M. Jameel, and M. Bashir. “An Exploratory Study of Malicious Link Posting on Social Media Applications.” <span class="source">USEC, co-located with NDSS.</span></li>
+      </ul>
+      <h3>Manuscripts in Submission</h3><ul class="pubs">
+        <li>M. Hassan, M. Raji, P. Nakamura, and M. Bashir. “Analyzing Discourse on Agentic AI: A Study of Reddit Communities.” <span class="source">Under review, iConference 2027.</span></li>
+        <li>M. Hassan, C. Gunter, S. Landau, and M. Bashir. “People, Policy, and Home Health Tech: User Mental Models for IoMT Integration.” <span class="source">Under review, <em>Information</em>.</span></li>
+      </ul>
+      <h3>Manuscripts in Preparation</h3><ul>
+        <li>M. Hassan and M. Bashir. “Understanding Privacy and Safety Concerns Associated with Automated License Plate Reader (ALPR) Surveillance: The FLOCK Case.”</li>
+        <li>M. Hassan and M. Bashir. “Discourse on AI and Law: A Study of Reddit Communities.”</li>
+        <li>M. Hassan and M. Bashir. “Understanding the Needs and Emotional Experiences of Neonatal Caregivers in Digital Health Contexts.”</li>
+        <li>M. Hassan, M. Jameel, T. Wang, and M. Bashir. “Unveiling Privacy and Security Gaps in FemTech Health Apps.”</li>
+        <li>M. Saad and M. Hassan. “Towards Characterizing COVID-19 Awareness on Twitter.”</li>
       </ul>
     </section>
-
-    <section>
-      <h2 id="experience">Professional Experience</h2>
-      <ul>
-        <li>
-          <strong>University of Illinois</strong> — Ph.D. Research Assistant (Dec 2020–present, IL, USA)<br>
-          Conducting security and privacy analyses of health technologies, including mobile, web, and IoT systems.
-        </li>
-        <li>
-          <strong>Discovery Partner Institute</strong> — Graduate Research Intern (June 2024–Dec 2024, Chicago IL)<br>
-          Multi-language privacy policies comparison; developed a pipeline for collecting and analyzing 2,400+ privacy policies.
-        </li>
-        <li>
-          <strong>ByteDance/TikTok Inc.</strong> — PhD Research Intern (May–Aug 2022, Chicago IL)<br>
-          Improved security and performance of sensitive applications using Intel SGX and Hashicorp Vault.
-        </li>
-      </ul>
+    <section id="recognition"><h2>Awards and Honors</h2>
+      <div class="cols"><ul>
+        <li>Distinguished Paper Award, SDIoTSec / NDSS, 2026</li>
+        <li>CRA Graduate Mentorship Award, 2026</li>
+        <li>University of Illinois Graduate Mentorship Certification, 2026</li>
+      </ul><ul>
+        <li>IAPP Westin Scholar, 2025</li>
+        <li>PEPR Student Grant Award, 2025</li>
+        <li>NDSS Student Award, 2023</li>
+        <li>USENIX SOUPS Student Award, 2023</li>
+      </ul></div>
+      <h3>Grants and Fellowships</h3><ul><li>Slanker UIUC Doctoral Fellowship (Slanker Dissertation Fellowship), University of Illinois Urbana-Champaign, 2026</li></ul>
     </section>
-
-    <section>
-      <h2 id="publications">Research Papers</h2>
-      <ul>
-        <li><strong>Conference Papers:</strong>
-          <ul>
-            <li>Designing for Transparency: A Multilingual Analysis of Privacy Policy Usability and Compliance in Chinese, Japanese, and Korean Contexts. <em>International Conference on Human-Computer Interaction, 2025</em>.</li>
-            <li>Listening to Users: Privacy and Security in Mobile Health Apps. <em>International Conference on Human-Computer Interaction 2025</em>.</li>
-            <li>Unveiling Privacy Measures in Mental Health Applications. <em>ACM UbiComp/ISWC MHSI 2023</em>.</li>
-            <li>Evaluating User Behavior in Smartphone Security: A Psychometric Perspective. <em>SOUPS 2023</em>.</li>
-            <li>An Exploratory Study of Malicious Link Posting on Social Media Applications. <em>USEC 2023</em>.</li>
-          </ul>
-        </li>
-        <li><strong>Poster:</strong> Multilingual Compliance: A Comparative Study of Privacy Policies in Chinese, Japanese, and Korean. <em>NeurIPS 2024 Workshop</em>.</li>
-        <li><strong>Under Submission:</strong> Privacy and Security in FemTech Apps (Title Changed for Anonymity).</li>
-        <li><strong>Preprints:</strong> Decoding User Concerns in AI Health Chatbots; Towards Characterizing COVID-19 Awareness on Twitter (Dataset Paper).</li>
-      </ul>
+    <section id="talks"><h2>Invited Talks</h2><ul>
+      <li><a href="http://ischool.illinois.edu/academics/courses/is202">IS 202: Social Aspects of Information Technology</a>, Fall 2026</li>
+      <li>CS 598 CG: Security and Privacy for Home IoT, Spring 2025</li>
+      <li>IS 364: Privacy and Information Technology, Fall 2025 and Fall 2024</li>
+      <li><a href="https://iti.illinois.edu/education/illinois-cyber-security-scholars-program-icssp">Illinois Cyber Security Scholars Program (ICSSP)</a> Seminar, Fall 2025, Fall 2024, and Fall 2023</li>
+    </ul></section>
+    <section id="conferences"><h2>Conference Participation</h2>
+      <h3>Workshops Organized</h3><ul><li>Organizer and Chair, Usable Security and Privacy for Connected Healthcare, co-located with SOUPS 2026</li><li>Organizer and Program Committee Member, Trustworthy-AI in IoMT Workshop, co-located with IEEE ICHI 2026</li></ul>
+      <h3>Presentations</h3><ul><li>“Investigating Engineering Challenges with Emerging IoT Frameworks,” Coordinated Science Laboratory Student Conference, UIUC, 2026</li><li>“Multilingual Compliance: A Comparative Study of Privacy Policies in Chinese, Japanese, and Korean,” NeurIPS Workshop on Regulatable Machine Learning, 2024</li><li>Co-authored work presented by a co-author at PEPR 2025, “Privacy Engineers on the Front Line: Bridging Technical and Managerial Skills” session</li></ul>
     </section>
-
-    <section>
-      <h2 id="projects">Notable Research Projects</h2>
-      <ul>
-        <li><strong>Health Technologies:</strong>
-          <ul>
-            <li>Usable Security and Privacy of IoMT devices</li>
-            <li>Characterizing the Security and Privacy Behavior of Mobile Health Applications</li>
-            <li>Security and Privacy Challenges of IoMT Ecosystem</li>
-            <li>Security and Privacy Discourse in Online Development Communities</li>
-          </ul>
-        </li>
-        <li><strong>Other Security and Privacy Research:</strong>
-          <ul>
-            <li>Secret Management using Zero-Trust</li>
-            <li>Fingerprinting and Tracking via Progressive Web Apps (PWAs)</li>
-          </ul>
-        </li>
-      </ul>
+    <section id="teaching"><h2>Teaching Experience</h2><p class="muted">Teaching assistant roles supporting lectures, labs, office hours, assignment development, and assessment.</p>
+      <div class="cols"><div><h3>University of Illinois Urbana-Champaign</h3><ul><li>CS 598, Security and Privacy of Smart Home IoT — Spring 2026</li><li>CS 464, Societal Impacts — Fall 2025</li><li>IS 515, Information Modeling — Spring and Fall 2024</li><li>IS 226, Introduction to HCI — Summer 2024</li><li>IS 446, Systems Analysis and Design — Fall 2022 and 2023</li><li>IS 364, Privacy and Information Technology — Spring 2023</li></ul></div><div><h3>University of Illinois Chicago</h3><ul><li>CS 107, Introduction to Computing and Programming — Fall 2021 and Spring 2022</li><li>CS 251, Data Structures — Spring 2021</li></ul></div></div>
     </section>
-
-    <section>
-      <h2 id="teaching">Teaching Experience</h2>
-      <ul>
-        <li><strong>PhD Teaching Assistant @ UIUC</strong> (Aug 2022–Dec 2024)<br>
-          Assisted with Privacy and Information Technology, System Infrastructure Design, and HCI classes.
-        </li>
-        <li><strong>PhD Teaching Assistant @ UIC</strong> (Jan 2021–May 2022)<br>
-          Lab instructor for Data Structures, conducted mock coding interviews, and graded coursework.
-        </li>
-      </ul>
+    <section id="research"><h2>Research Experience</h2>
+      <p class="entry"><strong>Ph.D. Research Assistant</strong>, University of Illinois Urbana-Champaign <span class="muted">(2022–present).</span> Usability, accessibility, privacy, and safety of mobile, web, and IoMT health technologies.</p>
+      <p class="entry"><strong>Graduate Research Intern</strong>, Discovery Partners Institute <span class="muted">(Summer 2024).</span> Developed a multilingual pipeline and analyzed a corpus of more than 2,400 privacy policies.</p>
+      <p class="entry"><strong>Research Intern, Application Security</strong>, ByteDance/TikTok <span class="muted">(Summer 2022).</span> Researched trusted execution environments and cloud workload security; improved secret-retrieval latency by 7%.</p>
+      <p class="entry"><strong>Research Intern, Application Security</strong>, Lahore University of Management Sciences <span class="muted">(2020).</span> Led research on the societal impacts of technology.</p>
     </section>
-
-    <section>
-      <h2 id="skills">Technical Skills</h2>
-      <ul>
-        <li><strong>Programming Languages:</strong> C/C++, Python, Java, JavaScript, MATLAB</li>
-        <li><strong>Data Analysis & Visualization:</strong> R, Excel, Tableau, Power BI</li>
-        <li><strong>Security:</strong> Pen Testing, Wireshark, Reverse Engineering, Linux, Intel SGX, Hashicorp Vault, Networking</li>
-        <li><strong>Technical:</strong> Docker, Firebase, Git, REST APIs, Adobe XD, HTML5 & CSS</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2 id="references">References</h2>
-      <ul>
-        <li><strong>Prof. Masooda Bashir, PhD</strong><br>
-          University of Illinois - Urbana Champaign<br>
-          Phone: +1 (217) 621-2164<br>
-          Email: mnb@illinois.edu
-        </li>
-      </ul>
+    <section id="service"><h2>Service to Profession</h2>
+      <p><strong>Program leadership.</strong> Technical Program Committee, IEEE ISoPE 2026; Organizer and Chair, Usable Security and Privacy for Connected Healthcare (SOUPS 2026); Program Committee and Organizer, Trustworthy-AI in IoMT Workshop (IEEE ICHI 2026).</p>
+      <p><strong>Peer review.</strong> ACM SIGCHI Papers and Case Studies (2024–2026); NeurIPS (2024–2026); ICIS, HAI, ASIS&amp;T, IDC, and USENIX PEPR (2026); SOUPS, IUI, and ACM CSCW Posters (2025); ACM UbiComp/ISWC Posters and Demos (2023); <em>International Journal of Electrical and Computer Engineering</em>.</p>
+      <h3>Departmental and University Service</h3><p>Reviewer, UIUC Undergraduate Research Symposium (2023–2026); mentor and supervisor to 4–5 undergraduate researchers annually at UIUC.</p>
+      <h3>Professional Membership</h3><p>Association for Information Science and Technology (ASIS&amp;T); International Association of Privacy Professionals (IAPP).</p>
     </section>
   </main>
+  <footer><div class="shell">Muhammad Hassan · University of Illinois Urbana-Champaign · Updated September 2026</div></footer>
 </body>
 </html>
