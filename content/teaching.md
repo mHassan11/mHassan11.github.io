@@ -10,7 +10,7 @@ aliases:
 - /conferences/
 ---
 
-## Teaching
+## Teaching assistantships
 I have supported 11 undergraduate and graduate course offerings across eight distinct courses at the University of Illinois. My teaching experience includes developing and delivering selected lectures aligned with learning objectives, designing assignments and assessments, independently leading programming laboratories, and providing individualized feedback and support.
 
 ### University of Illinois Urbana-Champaign · 2022–2026
@@ -28,6 +28,23 @@ I have supported 11 undergraduate and graduate course offerings across eight dis
 |---|---|
 | CS 107 — Introduction to Computing and Programming | Fall 2021, Spring 2022 |
 | CS 251 — Data Structures | Spring 2021 |
+
+## Academic service
+### Organization and program committees
+- Annual Privacy Everywhere Conference, UIUC (2027)
+- Organizer and Chair, Usable Security and Privacy for Connected Healthcare (SOUPS 2026)
+- Organizer and Program Committee, Trustworthy-AI in IoMT (IEEE ICHI 2026)
+- Technical Program Committee, IEEE Symposium on Privacy Expectations (ISoPE 2026)
+
+### Peer review
+ACM IUI (2025, 2027); ACM SIGCHI papers and case studies (2024–2026); NeurIPS and Regulatable ML Workshop (2024–2026); ICIS, HAI, ASIS&T, ACM IDC and USENIX PEPR (2026); USENIX SOUPS and ACM CSCW posters (2025); ACM UbiComp/ISWC posters and demos (2023).
+
+Journal reviewing: International Journal of Human–Computer Interaction; Telecommunications Policy; International Journal of Electrical and Computer Engineering.
+
+### University service and outreach
+- Undergraduate Research Apprenticeship Program (URAP), research mentorship (since 2023)
+- UIUC Undergraduate Research Symposium, judge (2024–2026; 2027 anticipated)
+- HackIllinois Hackathon, mentor (2023, 2024).
 
 ## Student mentorship
 I have mentored approximately four to five undergraduate researchers annually at UIUC. I completed the UIUC Graduate College Mentoring Certificate and CRA UR2PhD Graduate Student Mentor Training Course in 2026.
@@ -48,20 +65,3 @@ At UIUC: IS 202 Social Aspects of Information Technology (Fall 2026); IS 364 Pri
 - Investigating Engineering Challenges with Emerging IoT Frameworks — Coordinated Science Laboratory Student Conference, UIUC, 2026.
 - Privacy Engineers on the Front Line: Bridging Technical and Managerial Skills — PEPR 2025, collaborative work presented by Ramazan Yener.
 - Multilingual Compliance: A Comparative Study of Privacy Policies in Chinese, Japanese, and Korean — NeurIPS Workshop on Regulatable Machine Learning, 2024.
-
-## Academic service
-### Organization and program committees
-- Annual Privacy Everywhere Conference, UIUC (2027)
-- Organizer and Chair, Usable Security and Privacy for Connected Healthcare (SOUPS 2026)
-- Organizer and Program Committee, Trustworthy-AI in IoMT (IEEE ICHI 2026)
-- Technical Program Committee, IEEE Symposium on Privacy Expectations (ISoPE 2026)
-
-### Peer review
-ACM IUI (2025, 2027); ACM SIGCHI papers and case studies (2024–2026); NeurIPS and Regulatable ML Workshop (2024–2026); ICIS, HAI, ASIS&T, ACM IDC and USENIX PEPR (2026); USENIX SOUPS and ACM CSCW posters (2025); ACM UbiComp/ISWC posters and demos (2023).
-
-Journal reviewing: International Journal of Human–Computer Interaction; Telecommunications Policy; International Journal of Electrical and Computer Engineering.
-
-### University service and outreach
-- Undergraduate Research Apprenticeship Program (URAP), research mentorship (since 2023)
-- UIUC Undergraduate Research Symposium, judge (2024–2026; 2027 anticipated)
-- HackIllinois Hackathon, mentor (2023, 2024).

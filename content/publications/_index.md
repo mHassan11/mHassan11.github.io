@@ -4,4 +4,4 @@ description: Scholarly publications and preprints by Muhammad Hassan in HCI, AI,
   and technology governance.
 ---
 
-Selected and full publication records, organized by publication status. Follow the paper links for original sources, and visit [Google Scholar](https://scholar.google.com/citations?user=5I0iV6sAAAAJ&hl=en) for citation information.
+Journal, conference and workshop publications, followed by preprints. Select a title for the research summary or visit [Google Scholar](https://scholar.google.com/citations?user=5I0iV6sAAAAJ&hl=en) for citation information.

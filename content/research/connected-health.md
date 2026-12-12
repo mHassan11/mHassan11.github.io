@@ -13,11 +13,6 @@ metric_label: participant interviews in doctoral research
 weight: 2
 ---
 
-## Research focus
-My doctoral research examines the opportunities and challenges of adapting the Matter standard for home-based connected healthcare. The goal is to understand whether technical interoperability can support real-world needs for usability, privacy, security, and safety.
-
-## Methods and contributions
-The dissertation brings together scenario-based interviews with 40 participants, analysis of 13,008 issues and pull requests in the Matter reference implementation, and a custom HealthVitals telemetry prototype. The interviews examine user expectations; the repository study characterizes developer challenges; the prototype evaluates selected aspects of secure communication and network behavior.
-
-## Implications
-The work distinguishes technical feasibility from clinical readiness and emphasizes that interoperability must be evaluated alongside user needs, regulatory obligations, and system reliability. The repository study received a Distinguished Paper Award at SDIoTSec, co-located with NDSS 2026.
+- **Research focus:** Human-centered interoperability, privacy, security, and safety in connected healthcare and the Internet of Medical Things (IoMT).
+- **Doctoral research:** Combined interviews with 40 participants, analysis of 13,008 Matter repository issues and pull requests, and development and experimental evaluation of a custom HealthVitals telemetry prototype.
+- **Contributions:** Distinguished technical feasibility from clinical readiness; identified user and engineering considerations for dependable healthcare interoperability. The repository study received a Distinguished Paper Award at SDIoTSec (NDSS 2026).
