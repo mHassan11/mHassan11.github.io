@@ -1,0 +1,39 @@
+baseURL: https://mhassan11.github.io/
+languageCode: en-us
+title: Muhammad Hassan
+enableRobotsTXT: true
+disableKinds:
+- taxonomy
+- term
+params:
+  description: Muhammad Hassan — human-centered computing researcher in AI, HCI, digital
+    health, privacy, security, and technology governance. Ph.D. in Information Sciences,
+    University of Illinois Urbana-Champaign.
+  links:
+    email: mailto:mhassa42@illinois.edu
+    scholar: https://scholar.google.com/citations?user=5I0iV6sAAAAJ&hl=en
+    linkedin: https://www.linkedin.com/in/mhassan11/
+    orcid: https://orcid.org/0000-0002-5713-9658
+    github: https://github.com/mHassan11
+  image: images/muhammad-hassan.jpg
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+menu:
+  main:
+  - name: Research
+    url: /research/
+    weight: 1
+  - name: Publications
+    url: /publications/
+    weight: 2
+  - name: Experience
+    url: /experience/
+    weight: 3
+  - name: Teaching & service
+    url: /teaching/
+    weight: 4
+  - name: CV
+    url: /cv/
+    weight: 5
